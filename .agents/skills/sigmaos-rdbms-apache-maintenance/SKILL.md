@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-apache-maintenance
-description: Maintain SigmaOS-rdbms-apache (system): SigmaOS RDBMS — Apache database integrations component
+description: "Maintain SigmaOS-rdbms-apache (system): SigmaOS RDBMS — Apache database integrations component"
 ---
 
 # SigmaOS-rdbms-apache Maintenance & Parity Skill
