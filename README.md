@@ -16,7 +16,7 @@ GPL-3.0-or-later
 
 Related SigmaOS **database** repositories:
 
-- [SigmaOS-rdbms-dbeaver](../SigmaOS-rdbms-dbeaver/README.md) — SigmaOS RDBMS — DBeaver database GUI component
-- [SigmaOS-rdbms-metabase](../SigmaOS-rdbms-metabase/README.md) — SigmaOS RDBMS — Metabase BI on relational data
-- [SigmaOS-rdbms-postgresql](../SigmaOS-rdbms-postgresql/README.md) — SigmaOS RDBMS — PostgreSQL integration component
-- [SigmaOS-rdbms-superset](../SigmaOS-rdbms-superset/README.md) — SigmaOS RDBMS — Apache Superset BI on relational data
+- [SigmaOS-rdbms-dbeaver](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-dbeaver) — SigmaOS RDBMS — DBeaver database GUI component
+- [SigmaOS-rdbms-metabase](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-metabase) — SigmaOS RDBMS — Metabase BI on relational data
+- [SigmaOS-rdbms-postgresql](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-postgresql) — SigmaOS RDBMS — PostgreSQL integration component
+- [SigmaOS-rdbms-superset](https://github.com/AaryanSinghChauhan09/SigmaOS-rdbms-superset) — SigmaOS RDBMS — Apache Superset BI on relational data
