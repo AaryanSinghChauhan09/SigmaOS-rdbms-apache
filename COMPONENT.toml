@@ -2,7 +2,7 @@
 name = "SigmaOS-rdbms-apache"
 version = "0.1.0"
 category = "database"
-description = "SigmaOS RDBMS — Apache database integrations component"
+description = "RDBMS Apache integrations library"
 
 [consolidation]
 status = "consolidated"

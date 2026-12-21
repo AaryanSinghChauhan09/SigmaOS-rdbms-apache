@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS RDBMS — Apache database integrations component
+- **Description:** RDBMS Apache integrations library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rdbms-apache` · Version `0.1.0` · Kind `component` · Category `database`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
