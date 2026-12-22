@@ -1,6 +1,6 @@
 # SigmaOS-rdbms-apache
 
-- **Description:** SigmaOS RDBMS — Apache database integrations component
+- **Description:** RDBMS Apache integrations library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
