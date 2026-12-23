@@ -3,6 +3,7 @@ name = "SigmaOS-rdbms-apache"
 version = "0.1.0"
 category = "database"
 description = "RDBMS Apache integrations library"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
